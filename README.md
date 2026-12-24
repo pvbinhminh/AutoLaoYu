@@ -28,6 +28,8 @@ AutoLaoYu consists of three main components:
 
 Both server interfaces run concurrently on separate threads.
 
+! This project uses some external libraries, such as nlohmann; please do not get confused.
+
 ## API Reference
 
 Default ports:
