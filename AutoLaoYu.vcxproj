@@ -124,17 +124,17 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <ClCompile Include="scr\libs\WinAPIHelpers\WinAPIHelpers.cpp" />
-    <ClCompile Include="scr\this_project\main.cpp" />
-    <ClCompile Include="scr\this_project\Server.cpp" />
-    <ClCompile Include="scr\this_project\ToolChina\ToolChinaLaoYu.cpp" />
+    <ClCompile Include="src\libs\WinAPIHelpers\WinAPIHelpers.cpp" />
+    <ClCompile Include="src\this_project\main.cpp" />
+    <ClCompile Include="src\this_project\Server.cpp" />
+    <ClCompile Include="src\this_project\ToolChina\ToolChinaLaoYu.cpp" />
   </ItemGroup>
   <ItemGroup>
-    <ClInclude Include="scr\libs\Json\json.hpp" />
-    <ClInclude Include="scr\libs\SimpleHelpers\StringHelpers.h" />
-    <ClInclude Include="scr\libs\WinAPIHelpers\WinAPIHelpers.h" />
-    <ClInclude Include="scr\this_project\Server.h" />
-    <ClInclude Include="scr\this_project\ToolChina\ToolChinaLaoYu.h" />
+    <ClInclude Include="src\libs\Json\json.hpp" />
+    <ClInclude Include="src\libs\SimpleHelpers\StringHelpers.h" />
+    <ClInclude Include="src\libs\WinAPIHelpers\WinAPIHelpers.h" />
+    <ClInclude Include="src\this_project\Server.h" />
+    <ClInclude Include="src\this_project\ToolChina\ToolChinaLaoYu.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
